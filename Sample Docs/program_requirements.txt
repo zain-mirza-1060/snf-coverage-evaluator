@@ -1,0 +1,29 @@
+Program Requirements
+CMS defines criteria for Medicare skilled nursing facility (SNF) coverage. Real Medicare
+SNF coverage rules are long and full of edge cases.
+We’ve provided a simplified set of rules below for the exercise. Your program must accept a
+plaintext document and determine if the documentation supports SNF coverage using
+these rules.
+A patient qualifies for a covered SNF stay if either of the following criterion is met:
+
+Criterion 1 - Therapy
+1. The patient’s current level of function (CLOF) is worse than the prior level of function
+(PLOF), and
+2. The patient’s current level requires hands-on assistance from another person for
+transfers or ambulation.
+
+Criterion 2 – IV Antibiotics
+1. The patient is currently receiving IV antibiotics.
+2. Assume the current date is 2026-09-28.
+
+Therapy Assistance Levels
+
+(Ordered from most to least independent. Only the bold levels (5-8) count as hands-on assistance.)
+1. Independent (ind)
+2. Modified Independent (modi)
+3. Supervision or Setup (sup)
+4. Contact Guard Assist (cga)
+5. Minimal Assist (mina)
+6. Moderate Assist (moda)
+7. Maximal Assist (maxa)
+8. Dependent (dep)
