@@ -1,0 +1,191 @@
+*** SYNTHETIC RECORD - FICTIONAL PATIENT - NO PHI ***
+*** Generated for interview exercise use only. Not a real medical record. ***
+
+================================================================================
+NORTHFIELD COMMUNITY HOSPITAL
+DISCHARGE SUMMARY
+================================================================================
+
+Patient Name:      PACE, GWENDOLYN A.
+MRN:               6103877
+DOB:               01/22/1955          Age/Sex: 71 F
+Account #:         NC-2026-0918-902
+Admission Date:    09/18/2026
+Discharge Date:    09/24/2026
+Attending:         Marchetti, Dario, MD (Hospitalist)
+Consultants:       Infectious Disease (telephone, Ruiz, A., MD); PT; Case Management
+Disposition:       Pending, see discharge plan
+
+--------------------------------------------------------------------------------
+DIAGNOSES
+--------------------------------------------------------------------------------
+Principal:
+  Acute pyelonephritis with Escherichia coli bacteremia, resolved
+
+Secondary:
+  Sepsis present on admission, resolved
+  Acute kidney injury, resolved
+  Hypokalemia, corrected
+  Generalized deconditioning
+  Hyperlipidemia
+  Remote history of nephrolithiasis
+
+--------------------------------------------------------------------------------
+HOSPITAL COURSE
+--------------------------------------------------------------------------------
+Ms. Pace is a 71-year-old woman with no significant functional limitations at
+baseline who presented on 09/18 with two days of fever, right flank pain,
+dysuria, and one episode of near-syncope at home. Temperature on arrival was
+103.1 F, heart rate 118, blood pressure 92/54.
+
+She met sepsis criteria on presentation and was treated with 30 mL/kg
+crystalloid, blood and urine cultures, and empiric IV ceftriaxone. She did not
+require vasopressors and was managed on the medical floor. CT of the abdomen
+and pelvis showed right perinephric stranding consistent with pyelonephritis,
+no obstructing stone, no abscess.
+
+Blood cultures grew pan-sensitive E. coli in 2 of 4 bottles. Urine culture grew
+the same organism at greater than 100,000 CFU/mL. Infectious Disease was
+consulted by telephone on 09/20 and agreed with narrowing therapy.
+
+She defervesced by 09/21. Repeat blood cultures on 09/21 showed no growth.
+Creatinine peaked at 1.8 mg/dL on admission and returned to a baseline of
+0.8 mg/dL by 09/22 with fluid resuscitation.
+
+IV ceftriaxone was discontinued on 09/22 and she was transitioned to oral
+ciprofloxacin to complete a 14-day total course. She tolerated oral therapy
+without nausea and completed two full days of oral antibiotics in house before
+discharge. Her peripheral IV was removed on 09/23. No PICC or midline was
+placed at any point during this admission.
+
+She was deconditioned after several days of illness and bed rest. Physical
+therapy was consulted on 09/22. Her hospital stay was otherwise uncomplicated
+and she was medically stable for discharge on 09/24.
+
+--------------------------------------------------------------------------------
+ANTIMICROBIAL THERAPY
+--------------------------------------------------------------------------------
+Agent:       Ceftriaxone 1 g IV daily
+Indication:  Acute pyelonephritis with E. coli bacteremia
+Start:       09/18/2026
+Stop:        09/22/2026
+Status:      DISCONTINUED on 09/22. Converted to oral therapy. No IV
+             antibiotics are being continued at or after discharge.
+
+Agent:       Ciprofloxacin 500 mg PO BID
+Indication:  Completion of 14-day total antibiotic course
+Start:       09/22/2026
+Planned end: 10/01/2026
+Status at discharge: ACTIVE, ORAL ROUTE ONLY. Patient self-administers.
+
+Note from Dr. Ruiz, 09/22: organism is pan-sensitive with excellent oral
+bioavailability. No indication for prolonged parenteral therapy. No PICC line
+needed. Oral completion is appropriate.
+
+--------------------------------------------------------------------------------
+LINES, DRAINS, DEVICES
+--------------------------------------------------------------------------------
+Peripheral IV, left antecubital fossa - removed 09/23
+No central line. No PICC. No midline. No urinary catheter.
+
+--------------------------------------------------------------------------------
+FUNCTIONAL STATUS
+--------------------------------------------------------------------------------
+PRIOR LEVEL OF FUNCTION (PLOF), per patient, reflecting baseline before this
+illness:
+
+  Living situation:  Lives with her husband in a two-story home, bedroom on the
+                     second floor, 14 interior steps with a rail on one side
+  Bed mobility:      Independent
+  Transfers:         Independent
+  Ambulation:        Independent, no assistive device, walked roughly two miles
+                     four days a week with a neighborhood walking group
+  Stairs:            Independent, reciprocal pattern, no rail needed
+  Bathing/Dressing:  Independent
+  Toileting:         Independent
+  Driving:           Drives independently
+  Other:             Volunteers twice a week at the public library, gardens
+
+CURRENT LEVEL OF FUNCTION, as of 09/23/2026:
+
+  Bed mobility:      Independent
+  Sit to stand:      Modified Independent (Mod I), uses the armrests, no
+                     physical assistance and no supervision required
+  Transfers:         Modified Independent (Mod I), no physical assistance
+                     required for any transfer
+  Ambulation:        Modified Independent (Mod I). Ambulated 250 feet with a
+                     straight cane for distances. Household distances without a
+                     device. No physical assistance and no supervision required.
+                     Reports fatigue at the end of the distance.
+  Stairs:            Modified Independent (Mod I), 14 steps with rail, step-to
+                     pattern, no physical assistance required
+  Bathing:           Modified Independent (Mod I), declined shower chair,
+                     accepted grab bar education
+  Dressing:          Independent
+  Toileting:         Independent
+
+--------------------------------------------------------------------------------
+THERAPY EVALUATIONS
+--------------------------------------------------------------------------------
+PHYSICAL THERAPY EVALUATION - 09/22/2026 - Yamashita, E., PT, DPT
+
+  Patient seen at bedside, up to chair independently before the session began.
+  Pleasant, motivated, asking when she can get back to her walking group.
+
+  Patient shows a mild functional decline from her baseline. She walked two
+  miles regularly before this illness and now fatigues at 250 feet and prefers
+  a straight cane for longer distances. This is consistent with deconditioning
+  after six days of acute illness and reduced activity.
+
+  Importantly, she requires no physical assistance for any functional task.
+  All mobility, transfers, stairs, and ADLs are performed at a modified
+  independent level with a device or with extra time. No hands-on assist, no
+  contact guard, and no supervision were required at any point during the
+  session. Berg Balance Score 52/56. Timed Up and Go 11.8 seconds with cane.
+
+  She has a safe discharge environment. Her husband is retired, is home, and
+  can assist with groceries and household tasks during her recovery.
+
+  Recommendation: Discharge home. Home health physical therapy 2x/week for two
+  weeks to address endurance and return to her prior activity level, followed
+  by an independent walking program. Patient does not require a skilled nursing
+  facility level of care. She does not require 24-hour skilled nursing or
+  daily skilled therapy.
+
+OCCUPATIONAL THERAPY SCREEN - 09/22/2026 - Osei, B., OTR/L
+
+  No ADL deficits requiring skilled intervention. Home safety education
+  provided, including grab bar and nightlight recommendations. No skilled OT
+  indicated.
+
+--------------------------------------------------------------------------------
+DISCHARGE MEDICATIONS
+--------------------------------------------------------------------------------
+  Ciprofloxacin 500 mg PO BID through 10/01/2026
+  Atorvastatin 20 mg PO nightly
+  Potassium chloride 20 mEq PO daily x 5 days
+  Acetaminophen 500 mg PO q6h PRN
+  Multivitamin PO daily
+
+--------------------------------------------------------------------------------
+VITAL SIGNS AT DISCHARGE
+--------------------------------------------------------------------------------
+  Temp 97.9 F   HR 74   BP 122/70   RR 14   SpO2 99% on room air
+
+--------------------------------------------------------------------------------
+PERTINENT LABS AT DISCHARGE (09/24/2026)
+--------------------------------------------------------------------------------
+  WBC 6.9 K/uL        Hgb 12.4 g/dL      Plt 287 K/uL
+  Na 139 mmol/L       K 4.0 mmol/L       Cr 0.8 mg/dL (baseline)
+  Lactate 0.9 mmol/L
+  Blood cultures 09/21: NO GROWTH
+
+--------------------------------------------------------------------------------
+CASE MANAGEMENT NOTE - 09/23/2026 - Abernathy, D., RN
+--------------------------------------------------------------------------------
+Patient asked about "going to rehab for a couple of weeks to build strength
+back up" and her daughter called with the same question.
+
+Electronically signed: Marchetti, Dario, MD - 09/24/2026 15:47
+
+*** END OF SYNTHETIC RECORD ***

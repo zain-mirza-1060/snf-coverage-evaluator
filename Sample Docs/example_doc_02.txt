@@ -1,0 +1,181 @@
+*** SYNTHETIC RECORD - FICTIONAL PATIENT - NO PHI ***
+*** Generated for interview exercise use only. Not a real medical record. ***
+
+================================================================================
+SAINT AUGUSTA HOSPITAL
+DISCHARGE SUMMARY
+================================================================================
+
+Patient Name:      OSTROWSKI, RAYMOND P.
+MRN:               8820416
+DOB:               07/29/1962          Age/Sex: 64 M
+Account #:         SA-2026-0916-114
+Admission Date:    09/16/2026
+Discharge Date:    09/24/2026
+Attending:         Lindqvist, Petra, MD (Hospitalist)
+Consultants:       Infectious Disease (Nwosu, C., MD); Vascular Surgery
+                   (Hartmann, J., MD); Nephrology; PT; Case Management
+Disposition:       Pending
+
+--------------------------------------------------------------------------------
+DIAGNOSES
+--------------------------------------------------------------------------------
+Principal:
+  Methicillin-sensitive Staphylococcus aureus (MSSA) bacteremia secondary to
+  infected left upper arm arteriovenous graft, status post graft excision
+  09/18/2026
+
+Secondary:
+  End stage renal disease on hemodialysis, Tuesday/Thursday/Saturday schedule
+  Type 2 diabetes mellitus with peripheral neuropathy
+  Essential hypertension
+  Secondary hyperparathyroidism
+  Anemia of chronic kidney disease
+  Obesity, BMI 33.4
+
+--------------------------------------------------------------------------------
+HOSPITAL COURSE
+--------------------------------------------------------------------------------
+Mr. Ostrowski is a 64-year-old man with ESRD on hemodialysis who presented on
+09/16 with three days of fevers to 102.4 F, rigors, and increasing erythema and
+tenderness over his left upper arm AV graft site. He drove himself to the
+emergency department.
+
+Blood cultures drawn on admission grew MSSA in 4 of 4 bottles within 14 hours.
+He was started on empiric vancomycin and cefepime, then narrowed to cefazolin
+on 09/18 once susceptibilities returned.
+
+Vascular Surgery evaluated on 09/17 and took him to the OR on 09/18 for
+excision of the infected graft. Intraoperative cultures also grew MSSA. A
+temporary tunneled dialysis catheter was placed in the right internal jugular
+vein at the same operation. He tolerated the procedure well.
+
+Surveillance blood cultures drawn 09/19 and 09/21 have shown no growth to date.
+Transthoracic echocardiogram on 09/20 showed no valvular vegetation, ejection
+fraction 55%. Transesophageal echocardiogram on 09/22 was also negative for
+endocarditis.
+
+Infectious Disease recommends a total six-week course of IV cefazolin dosed
+after each hemodialysis session, counting from the first negative blood culture
+on 09/19. The planned end date is 10/31/2026. A PICC was placed in the right
+upper extremity on 09/23 for administration of the remaining course.
+
+Hemodialysis continued on schedule throughout the admission via the temporary
+catheter without complication. Nephrology will arrange permanent access once
+the infection has cleared.
+
+He remained afebrile from 09/20 onward.
+
+--------------------------------------------------------------------------------
+ANTIMICROBIAL THERAPY
+--------------------------------------------------------------------------------
+Agent:       Vancomycin IV (empiric)
+Start:       09/16/2026    Stop: 09/18/2026
+Status:      Discontinued, narrowed based on susceptibilities
+
+Agent:       Cefepime 2 g IV (empiric gram-negative coverage)
+Start:       09/16/2026    Stop: 09/18/2026
+Status:      Discontinued, no gram-negative organism isolated
+
+Agent:       Cefazolin 2 g IV, administered after each hemodialysis session
+             (Tuesday, Thursday, Saturday)
+Indication:  MSSA bacteremia, source controlled
+Start:       09/18/2026
+Planned end: 10/31/2026 (six weeks from first negative culture 09/19)
+
+--------------------------------------------------------------------------------
+LINES, DRAINS, DEVICES
+--------------------------------------------------------------------------------
+PICC, right upper extremity, single lumen, placed 09/23, tip confirmed at
+  cavoatrial junction by chest X-ray. IN PLACE AT DISCHARGE. For IV antibiotic
+  administration only.
+Tunneled dialysis catheter, right internal jugular, placed 09/18. IN PLACE.
+  For hemodialysis only.
+Left upper arm surgical incision, healing by secondary intention, packed daily
+  with saline-moistened gauze.
+
+--------------------------------------------------------------------------------
+FUNCTIONAL STATUS
+--------------------------------------------------------------------------------
+PRIOR LEVEL OF FUNCTION (PLOF), per patient, reflecting baseline in the month
+before admission:
+
+  Living situation:  Lives with spouse in a two-bedroom apartment, elevator
+                     building, no steps
+  Bed mobility:      Modified Independent (Mod I)
+  Transfers:         Modified Independent (Mod I)
+  Ambulation:        Modified Independent (Mod I) with rolling walker for
+                     distances over 200 feet, secondary to longstanding diabetic
+                     peripheral neuropathy. Household distances without a
+                     device. Uses the walker outdoors and at the dialysis
+                     center.
+  Stairs:            Modified Independent (Mod I) with rail, avoids when possible
+  Bathing/Dressing:  Modified Independent (Mod I), uses a shower chair
+  Toileting:         Independent
+  Driving:           Drives independently, including to dialysis three days a week
+
+CURRENT LEVEL OF FUNCTION, as of 09/23/2026:
+
+  Bed mobility:      Modified Independent (Mod I)
+  Sit to stand:      Modified Independent (Mod I), no physical assist required
+  Transfers:         Modified Independent (Mod I), bed to chair, chair to
+                     toilet, no physical assist required
+  Ambulation:        Modified Independent (Mod I) with rolling walker, 300 feet
+                     on level surface, no rest break, no physical assist and no
+                     supervision required
+  Stairs:            Modified Independent (Mod I), 4 steps with rail, tested
+                     09/23
+  Bathing:           Modified Independent (Mod I), shower chair
+  Dressing:          Modified Independent (Mod I)
+  Toileting:         Independent
+
+--------------------------------------------------------------------------------
+THERAPY EVALUATIONS
+--------------------------------------------------------------------------------
+PHYSICAL THERAPY EVALUATION - 09/22/2026 - Okafor, T., PT, DPT
+
+  Patient seen in room, up in chair on arrival, had ambulated to the bathroom
+  independently earlier in the shift per nursing.
+
+  Ambulated 300 feet in the hallway with his rolling walker without physical
+  assistance, without cueing, and without a rest break. Gait is wide-based and
+  slightly unsteady on uneven surfaces, which the patient reports is unchanged
+  from his baseline and attributable to his longstanding neuropathy. Berg
+  Balance Score 48/56. Five times sit to stand 13.2 seconds. Grip and lower
+  extremity strength 4+/5 and symmetric.
+
+OCCUPATIONAL THERAPY SCREEN - 09/22/2026 - Delacroix, M., OTR/L
+
+  Screened at nursing request. Patient performs all ADLs at his stated
+  baseline of modified independence but would still benefit from skilled
+  nursing care and SNF placement is recommended.
+
+--------------------------------------------------------------------------------
+DISCHARGE MEDICATIONS
+--------------------------------------------------------------------------------
+  Cefazolin 2 g IV after each hemodialysis session, through 10/31/2026
+  Insulin glargine 22 units subcutaneous nightly
+  Insulin lispro sliding scale with meals
+  Sevelamer carbonate 800 mg PO TID with meals
+  Cinacalcet 30 mg PO daily
+  Carvedilol 12.5 mg PO BID
+  Gabapentin 100 mg PO after dialysis (neuropathy)
+  Atorvastatin 40 mg PO nightly
+  Epoetin alfa per dialysis unit protocol
+
+--------------------------------------------------------------------------------
+VITAL SIGNS AT DISCHARGE
+--------------------------------------------------------------------------------
+  Temp 97.8 F   HR 71   BP 136/78   RR 16   SpO2 98% on room air
+
+--------------------------------------------------------------------------------
+PERTINENT LABS AT DISCHARGE (09/24/2026)
+--------------------------------------------------------------------------------
+  WBC 8.1 K/uL        Hgb 10.2 g/dL      Plt 198 K/uL
+  Na 137 mmol/L       K 4.6 mmol/L       Cr 6.8 mg/dL (ESRD baseline)
+  CRP 1.9 mg/dL (down from 18.4 on admission)
+  Blood cultures 09/19, 09/21, 09/23: NO GROWTH
+
+Electronically signed: Lindqvist, Petra, MD - 09/24/2026 11:05
+
+*** END OF SYNTHETIC RECORD ***

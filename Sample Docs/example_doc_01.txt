@@ -1,0 +1,179 @@
+*** SYNTHETIC RECORD - FICTIONAL PATIENT - NO PHI ***
+*** Generated for interview exercise use only. Not a real medical record. ***
+
+================================================================================
+MERIDIAN VALLEY REGIONAL MEDICAL CENTER
+DISCHARGE SUMMARY
+================================================================================
+
+Patient Name:      WHITFIELD, DOLORES R.
+MRN:               4471902
+DOB:               03/11/1948          Age/Sex: 78 F
+Account #:         MV-2026-0914-338
+Admission Date:    09/14/2026
+Discharge Date:    09/21/2026
+Attending:         Okonkwo, Adaeze T., MD (Hospitalist)
+Consultants:       Orthopedic Surgery (Reyes, M., MD); PT; OT; Case Management
+Disposition:       Pending
+
+--------------------------------------------------------------------------------
+DIAGNOSES
+--------------------------------------------------------------------------------
+Principal:
+  Closed displaced fracture, left femoral neck, status post open reduction and
+  internal fixation 09/15/2026
+
+Secondary:
+  Acute blood loss anemia, post-operative
+  Essential hypertension
+  Hypothyroidism
+  Osteoporosis
+  Mild cognitive impairment, stable
+  Postoperative acute pain
+
+--------------------------------------------------------------------------------
+HOSPITAL COURSE
+--------------------------------------------------------------------------------
+Ms. Whitfield is a 78-year-old woman who lives alone in a one-story home and was
+brought in by EMS after a mechanical fall in her kitchen on the evening of
+09/14. She reported catching her foot on a rug edge. No loss of consciousness,
+no head strike. She was unable to bear weight on the left leg at the scene.
+
+Plain films and CT confirmed a displaced left femoral neck fracture. Orthopedic
+Surgery took her to the OR on 09/15 for ORIF with a sliding hip screw
+construct. The procedure was uncomplicated. Estimated blood loss 350 mL.
+
+Postoperative course was notable for a hemoglobin drop from 11.8 to 8.4 g/dL on
+POD1, attributed to operative blood loss. She received one unit of packed red
+blood cells on 09/16 with appropriate response to 9.6 g/dL, stable thereafter.
+No overt bleeding.
+
+Pain control was initially difficult. She was transitioned from IV hydromorphone
+to scheduled oral acetaminophen with oxycodone as needed by 09/18 with adequate
+control. She had one episode of overnight confusion on 09/16 that resolved and
+did not recur; delirium workup was negative and her baseline mild cognitive
+impairment was confirmed by her daughter as unchanged.
+
+Weight-bearing status was advanced to weight bearing as tolerated on the left
+lower extremity per Dr. Reyes on 09/17. Therapy was consulted the same day.
+
+Surgical site is clean, dry, and intact with staples in place. Staples to be
+removed 10/01. No signs of surgical site infection. Afebrile throughout the
+admission after POD1.
+
+She was medically stable for discharge on 09/21.
+
+--------------------------------------------------------------------------------
+ANTIMICROBIAL THERAPY
+--------------------------------------------------------------------------------
+Agent:       Cefazolin 2 g IV
+Indication:  Perioperative surgical prophylaxis
+Start:       09/15/2026 (pre-incision)
+Stop:        09/16/2026 (3 doses total, completed per protocol)
+Status at discharge: COMPLETED. No further antibiotic therapy indicated.
+                     No antibiotics on the discharge medication list.
+                     No antibiotics to be continued at the receiving facility.
+
+--------------------------------------------------------------------------------
+LINES, DRAINS, DEVICES
+--------------------------------------------------------------------------------
+Peripheral IV, right forearm - removed 09/21 prior to discharge
+Foley catheter - placed 09/15 intraoperatively, removed 09/17, voiding trial passed
+No central line. No PICC. No ports.
+
+--------------------------------------------------------------------------------
+FUNCTIONAL STATUS
+--------------------------------------------------------------------------------
+PRIOR LEVEL OF FUNCTION (PLOF), per patient and daughter, reflecting baseline
+approximately two weeks before admission:
+
+  Living situation:  Lives alone, one-story home, three entry steps with rail
+  Bed mobility:      Modified Independent (Mod I)
+  Transfers:         Modified Independent (Mod I), uses furniture for support
+  Ambulation:        Modified Independent (Mod I) with single point cane,
+                     community distances, approximately 400 feet without rest
+  Stairs:            Modified Independent (Mod I) with unilateral rail
+  Bathing/Dressing:  Modified Independent (Mod I), uses shower chair and
+                     long-handled sponge
+  Toileting:         Independent
+  Driving:           Stopped driving in 2024
+
+CURRENT LEVEL OF FUNCTION, as of 09/20/2026:
+
+  Bed mobility:      Moderate Assist (Mod A) - requires assist to bring left leg
+                     off the bed edge and to achieve upright sitting
+  Sit to stand:      Maximal Assist (Max A) x1 with rolling walker; patient
+                     contributes an estimated 30% of the effort
+  Transfers:         Maximal Assist (Max A) x1, bed to chair, squat pivot
+  Ambulation:        Maximal Assist (Max A) x1 with rolling walker, 12 feet with
+                     one standing rest break; gait belt in use
+  Stairs:            Not attempted, unsafe at current level
+  Bathing:           Maximal Assist (Max A), seated, at bedside
+  Dressing:          Moderate Assist (Mod A) lower body, Supervision upper body
+  Toileting:         Maximal Assist (Max A), bedside commode
+
+--------------------------------------------------------------------------------
+THERAPY EVALUATIONS
+--------------------------------------------------------------------------------
+PHYSICAL THERAPY EVALUATION - 09/17/2026 - Bhatt, R., PT, DPT
+
+  Patient seen at bedside. Alert, pleasant, motivated, follows multistep
+  commands. Left hip incision intact. Reports pain 6/10 with movement.
+
+  Patient demonstrates a substantial decline from her documented prior level of
+  function. She ambulated community distances with a single point cane prior to
+  admission and now requires maximal assistance of one with a rolling walker for
+  12 feet. Left lower extremity strength 2+/5 hip flexion, 3/5 knee extension,
+  limited by pain and surgical guarding. Standing balance is poor; she required
+  two episodes of physical correction to prevent a loss of balance during the
+  session.
+
+  She is not safe to return to her home alone. She has clear rehabilitation
+  potential and will benefit from daily skilled physical therapy.
+
+  Recommendation: Skilled nursing facility for short-term rehabilitation.
+  Frequency 5-6x/week. Estimated length of stay 3-4 weeks.
+
+OCCUPATIONAL THERAPY EVALUATION - 09/18/2026 - Feldman, K., OTR/L
+
+  Decline from baseline in lower body ADLs. Requires maximal assist for bathing
+  and toileting and moderate assist for lower body dressing, against a baseline
+  of modified independence in all ADLs. Cognition adequate for safety training.
+
+  Recommendation: Skilled OT at a skilled nursing facility, 5x/week.
+
+--------------------------------------------------------------------------------
+DISCHARGE MEDICATIONS
+--------------------------------------------------------------------------------
+  Acetaminophen 650 mg PO q6h scheduled
+  Oxycodone 5 mg PO q6h PRN moderate to severe pain
+  Apixaban 2.5 mg PO BID x 30 days (VTE prophylaxis)
+  Levothyroxine 75 mcg PO daily
+  Amlodipine 5 mg PO daily
+  Docusate 100 mg PO BID
+  Vitamin D3 2000 IU PO daily
+  Calcium carbonate 600 mg PO BID
+
+--------------------------------------------------------------------------------
+VITAL SIGNS AT DISCHARGE
+--------------------------------------------------------------------------------
+  Temp 98.1 F   HR 76   BP 128/74   RR 16   SpO2 97% on room air
+
+--------------------------------------------------------------------------------
+PERTINENT LABS AT DISCHARGE (09/21/2026)
+--------------------------------------------------------------------------------
+  WBC 7.2 K/uL        Hgb 9.8 g/dL       Plt 244 K/uL
+  Na 138 mmol/L       K 4.1 mmol/L       Cr 0.9 mg/dL
+  CRP 2.1 mg/dL (trending down from 6.8 on 09/16)
+
+--------------------------------------------------------------------------------
+CASE MANAGEMENT NOTE - 09/20/2026 - Vasquez, L., RN, BSN
+--------------------------------------------------------------------------------
+Spoke with patient and daughter, Karen W., who lives 90 minutes away and works
+full time. Daughter cannot provide 24-hour supervision. Patient agreeable to
+short-term rehab and states she wants to get back to her own home. Insurance is
+traditional Medicare Part A.
+
+Electronically signed: Okonkwo, Adaeze T., MD - 09/21/2026 14:32
+
+*** END OF SYNTHETIC RECORD ***
